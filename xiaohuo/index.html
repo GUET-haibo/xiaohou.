@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>侯恩煜 - 个人网页</title>
+    <meta name="description" content="侯恩煜的个人网页，展示个人信息、兴趣爱好、技能学习历程等">
+    <meta name="keywords" content="侯恩煜,个人网页,大学生,编程,前端开发">
+    
+    <!-- 样式文件 -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/animations.css">
+    
+    <!-- 图标库 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- 页面加载器 -->
+    <div class="page-loader">
+        <div class="loading"></div>
+    </div>
+
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-container">
+                <div class="logo">侯恩煜</div>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#home">首页</a></li>
+                    <li><a href="#about">关于我</a></li>
+                    <li><a href="#interests">兴趣爱好</a></li>
+                    <li><a href="#skills">技能历程</a></li>
+                    <li><a href="#gallery">相册</a></li>
+                    <li><a href="#contact">联系我</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 主要内容 -->
+    <main>
+        <!-- Hero区域 - 个人信息展示 -->
+        <section id="home" class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>侯恩煜</h1>
+                    <p class="subtitle">19岁 | 男 | SWPU数学相关专业</p>
+                    <p class="description">热爱运动与数学探索的大学生</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 兴趣爱好板块 -->
+        <section id="interests" class="section">
+            <div class="container">
+                <h2 class="section-title">兴趣爱好</h2>
+                <div class="interests-grid">
+                    <div class="card interest-card">
+                        <div class="interest-icon">💻</div>
+                        <h3>数学与峡谷探索</h3>
+                        <p>热爱打游戏，尤其是喜欢王者荣耀，享受被队友解决的过程</p>
+                    </div>
+                    <div class="card interest-card">
+                        <div class="interest-icon">🎵</div>
+                        <h3>音乐欣赏与演奏</h3>
+                        <p>喜欢各种类型的音乐，偶尔也会尝试演奏</p>
+                    </div>
+                    <div class="card interest-card">
+                        <div class="interest-icon">🏀</div>
+                        <h3>篮球、跑步等运动</h3>
+                        <p>热爱运动，喜欢篮球和跑步，保持健康的身体</p>
+                    </div>
+                    <div class="card interest-card">
+                        <div class="interest-icon">📸</div>
+                        <h3>摄影与旅行记录</h3>
+                        <p>喜欢用镜头记录美好的瞬间，探索不同的地方</p>
+                    </div>
+                    <div class="card interest-card">
+                        <div class="interest-icon">📚</div>
+                        <h3>读书与写作</h3>
+                        <p>享受阅读的乐趣，经常也会写一些文字</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 技能与学习历程 -->
+        <section id="skills" class="section">
+            <div class="container">
+                <h2 class="section-title">技能与学习历程</h2>
+                <div class="timeline-container">
+                    <!-- 时间轴内容将通过JavaScript动态生成 -->
+                </div>
+            </div>
+        </section>
+
+        <!-- 照片与日常分享 -->
+        <section id="gallery" class="section">
+            <div class="container">
+                <h2 class="section-title">照片与日常分享</h2>
+                <div class="gallery-filter">
+                    <button class="active" data-category="all">全部</button>
+                    <button data-category="校园">校园</button>
+                    <button data-category="学习">学习</button>
+                    <button data-category="运动">运动</button>
+                    <button data-category="兴趣">兴趣</button>
+                </div>
+                <div class="gallery-container">
+                    <!-- 相册内容将通过JavaScript动态生成 -->
+                </div>
+            </div>
+        </section>
+
+        <!-- 特色功能 -->
+        <section id="features" class="section">
+            <div class="container">
+                <h2 class="section-title">特色功能</h2>
+                <div class="features-grid">
+                    <div class="card feature-card">
+                        <div class="feature-icon">💬</div>
+                        <h3>留言板</h3>
+                        <p>访客可以在这里留言互动</p>
+                        <button class="btn">查看留言</button>
+                    </div>
+                    <div class="card feature-card">
+                        <div class="feature-icon">🎵</div>
+                        <h3>音乐播放器</h3>
+                        <p>展示我喜欢的音乐歌单</p>
+                        <button class="btn">播放音乐</button>
+                    </div>
+                    <div class="card feature-card">
+                        <div class="feature-icon">💭</div>
+                        <h3>随机语录</h3>
+                        <p>每天展示一句励志或喜欢的语句</p>
+                        <button class="btn">查看语录</button>
+                    </div>
+                    <div class="card feature-card">
+                        <div class="feature-icon">🌐</div>
+                        <h3>多语言切换</h3>
+                        <p>支持中英文显示，方便国际交流</p>
+                        <button class="btn">切换语言</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 联系我 -->
+        <section id="contact" class="section">
+            <div class="container">
+                <h2 class="section-title">联系我</h2>
+                <div class="contact-content">
+                    <div class="card">
+                        <h3>联系方式</h3>
+                        <p>欢迎与我交流学习心得和数学问题</p>
+                        <div class="contact-info">
+                            <p><i class="fas fa-envelope"></i> 邮箱：待补充</p>
+                            <p><i class="fas fa-phone"></i> 电话：待补充</p>
+                            <p><i class="fas fa-map-marker-alt"></i> 位置：待补充</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 侯恩煜大王. 保留所有权利.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript文件 -->
+    <script src="js/main.js"></script>
+    <script src="js/timeline.js"></script>
+    <script src="js/gallery.js"></script>
+    <script src="js/features.js"></script>
+</body>
+</html>
